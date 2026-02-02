@@ -63,6 +63,9 @@ Stores loyalty program information.
 
 ---
 
+
+---
+
 ## 📌 Questions Answered
 
 1. Total amount spent by each customer  
@@ -80,29 +83,61 @@ Each question is clearly labeled and solved in `queries.sql`.
 
 ---
 
-## 🔍 Key Insights
+## 📊 Sample Outputs
 
-- Sushi generates higher loyalty points due to a 2× multiplier.
-- Customers show increased value after joining the membership program.
-- A small number of menu items drive the majority of sales.
+Below are example outputs from selected queries to demonstrate
+the insights generated from the analysis.
+
+---
+
+### Total Amount Spent by Each Customer
+
+| customer_id | total_spent |
+|------------|-------------|
+| A          | 76          |
+| B          | 74          |
+| C          | 36          |
+
+---
+
+### Most Popular Item for Each Customer
+
+| customer_id | product_name | purchase_count |
+|------------|--------------|----------------|
+| A          | ramen        | 3              |
+| B          | curry        | 2              |
+| C          | ramen        | 3              |
+
+---
+
+### Loyalty Points Summary
+
+| customer_id | total_points |
+|------------|--------------|
+| A          | 860          |
+| B          | 940          |
+| C          | 360          |
+
+These outputs highlight customer spending patterns,
+item preferences, and the effect of loyalty reward rules.
 
 ---
 
 ## 🚀 How to Run This Project
 
 1. Open **MySQL Workbench**
-2. Run `schema.sql` to create tables and insert data
+2. Run `schema.sql` to create the database and insert data
 3. Run queries from `queries.sql`
-4. Review results for each business question
+4. Review outputs for each business question
 
 ---
 
 ## 📈 What This Project Demonstrates
 
-- Ability to translate business questions into SQL queries
+- Translating business problems into SQL queries
 - Strong understanding of relational databases
 - Clean, readable, and well-documented SQL
-- Portfolio-ready SQL analysis project
+- A portfolio-ready SQL analytics project
 
 ---
 
@@ -110,3 +145,4 @@ Each question is clearly labeled and solved in `queries.sql`.
 
 **Ronit Bhatia**  
 Aspiring Data Analyst | SQL | Data Analysis
+
